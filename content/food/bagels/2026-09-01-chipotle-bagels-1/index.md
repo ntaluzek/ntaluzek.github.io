@@ -21,15 +21,15 @@ When something is spiced with chipotle peppers I always gravitate to it. I feel 
 ## What I did
 The recipe followed close to my recent pattern for 400g flour batches. The big exception being the addition of chipotle peppers in adobo sauce. Water was reduced to compensate for the liquid that would be coming with the peppers and sauce. It was assumed theat the peppers/sauce would be about 75% water so the 50 grams contributed 37.5g water. Since the chipotle pepper flavor is the star of the show here I also decided last minute to sub out barley malt syrup for agave. It felt like the right choice as they are two flavors commonly found together (but really because it means I don't have to worry about buying more barley malt syrup as soon). 
 
-| Ingredient | Baker's Percentage | Measurement (g) |
-|---|---|---|
-|Bread Flour (12.7% protein) |96.17%|385|
-|Vital Wheat Gluten|3.83%|15|
-|Instant Yeast|0.95%|3.8|
-|Salt|1.50%|6.0|
-|Water|47.50%|190|
-|Agave Syrup|5.00%|20|
-|Chipotle Peppers in Adobo Sauce|12.50%|50*|
+| Ingredient                      | Baker's Percentage | Measurement (g) |
+| ------------------------------- | ------------------ | --------------- |
+| Bread Flour (12.7% protein)     | 96.17%             | 385             |
+| Vital Wheat Gluten              | 3.83%              | 15              |
+| Instant Yeast                   | 0.95%              | 3.8             |
+| Salt                            | 1.50%              | 6.0             |
+| Water                           | 47.50%             | 190             |
+| Agave Syrup                     | 5.00%              | 20              |
+| Chipotle Peppers in Adobo Sauce | 12.50%             | 50*             |
 
 *about 3 peppers plus the sauce that clung to them
 
